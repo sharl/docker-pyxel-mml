@@ -1,0 +1,8 @@
+services:
+  pyxel-mml:
+    image: pyxel-mml
+    container_name: mml
+    build: .
+    ports:
+      - 15678:15678
+    restart: always
